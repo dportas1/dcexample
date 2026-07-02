@@ -1,0 +1,88 @@
+version: 1.0.0
+kind: DataContract
+apiVersion: v3.1.0
+id: my-data-contract
+name: My Data Contract
+status: draft
+servers:
+- server: databricks
+  type: databricks
+  catalog: mycat
+  schema: own
+schema:
+- name: car
+  physicalType: table
+  businessName: car
+  logicalType: object
+  physicalName: car
+  properties:
+  - name: idnum
+    physicalType: int
+    customProperties:
+    - property: databricksType
+      value: int
+    logicalType: integer
+    required: true
+  - name: car
+    physicalType: varchar(50)
+    customProperties:
+    - property: databricksType
+      value: varchar(50)
+    logicalType: string
+    required: true
+  - name: mpg
+    physicalType: decimal(10,2)
+    customProperties:
+    - property: databricksType
+      value: decimal(10,2)
+    logicalType: number
+    required: true
+  - name: cylinders
+    physicalType: tinyint
+    customProperties:
+    - property: databricksType
+      value: tinyint
+    logicalType: integer
+    required: true
+  - name: displacement
+    physicalType: decimal(10,2)
+    customProperties:
+    - property: databricksType
+      value: decimal(10,2)
+    logicalType: number
+    required: true
+  - name: horsepower
+    physicalType: decimal(10,2)
+    customProperties:
+    - property: databricksType
+      value: decimal(10,2)
+    logicalType: number
+    required: true
+  - name: weight
+    physicalType: decimal(10,2)
+    customProperties:
+    - property: databricksType
+      value: decimal(10,2)
+    logicalType: number
+    required: true
+  - name: acceleration
+    physicalType: decimal(10,2)
+    customProperties:
+    - property: databricksType
+      value: decimal(10,2)
+    logicalType: number
+    required: true
+  - name: origin
+    physicalType: varchar(50)
+    customProperties:
+    - property: databricksType
+      value: varchar(50)
+    logicalType: string
+    required: true
+  - name: dt
+    physicalType: date
+    customProperties:
+    - property: databricksType
+      value: date
+    logicalType: date
+    required: true

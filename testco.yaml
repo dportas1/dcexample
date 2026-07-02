@@ -1,0 +1,15 @@
+apiVersion: v3.1.0
+id: something
+version: 1.0.0
+status: active
+
+schema:
+  - name: some_object
+    properties:
+        - name: num
+          type: number
+          required: true
+          unique: true
+        - name: name
+          type: string
+          required: false

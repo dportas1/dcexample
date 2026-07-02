@@ -1,0 +1,44 @@
+apiVersion: v3.1.0
+kind: DataContract
+id: urn:datacontract:databricks:tblx
+name: tblx
+version: 1.0.0
+status: draft
+domain: uncategorised
+dataProduct: tblx
+
+description:
+  purpose: Data contract for the tblx table.
+  usage: Provides col1 and col2 columns for downstream consumption.
+  limitations: ""
+
+tenant: ""
+
+servers:
+  - server: databricks-workspace
+    type: databricks
+    host: dbc-f76c8239-127b.cloud.databricks.com
+    catalog: mycat
+    schema: own
+    format: delta
+    description: Primary Databricks workspace hosting tblx.
+
+schema:
+  - name: tblx
+    physicalName: tblx
+    logicalType: object
+    physicalType: table
+    description: ""
+    properties:
+      - name: col1
+        logicalType: integer
+        physicalType: INT
+        required: false
+        unique: true
+        description: ""
+      - name: col2
+        logicalType: date
+        physicalType: DATE
+        required: false
+        unique: false
+        description: ""

@@ -1,0 +1,22 @@
+apiVersion: v3.1.0
+kind: DataContract
+id: urn:datacontract:my-csv-contract
+version: 1.0.0
+status: active
+
+schema:
+  - name: fruity_stuff
+    properties:
+        - name: id
+          type: string
+          required: true
+          unique: true
+        - name: name
+          type: string
+          required: false
+
+servers:
+  - server: production
+    type: local
+    format: csv
+    path: ./fruity.txt
